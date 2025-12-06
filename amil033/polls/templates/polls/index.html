@@ -1,0 +1,79 @@
+{% load static %}
+<!doctype html>
+<html lang="az">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Reseptlər — Sadə</title>
+  <link rel="stylesheet" href="{% static 'polls/style.css' %}">
+</head>
+<body>
+  <div class="app">
+    <div class="sidebar"></div>
+    <main class="main">
+      <header>
+        <h1>Kateqoriyalar</h1>
+        <div class="button">Bütün</div>
+      </header>
+
+      <div class="cats" aria-label="kateqoriyalar">
+        <div class="cat">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=400&auto=format&fit=crop" alt="Səhər yeməyi">
+          <p>Ət</p>
+        </div>
+        <div class="cat">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=400&auto=format&fit=crop" alt="Bitki">
+          <p>Vegan</p>
+        </div>
+        <div class="cat">
+          <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?q=80&w=400&auto=format&fit=crop" alt="Ət">
+          <p>Makaron</p>
+        </div>
+        <div class="cat">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=400&auto=format&fit=crop" alt="Desert">
+          <p>Qarisiq</p>
+        </div>
+      </div>
+
+      <div class="hero">
+        <h2>Sadə və ləzzətli</h2>
+        
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <div class="media"><img src="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=1200&auto=format&fit=crop" alt="Burger"></div>
+          <h3>Burger</h3>
+          <div class="meta"><span>10 dəq</span><span>•</span><span>atisdirma</span></div>
+        </article>
+
+   
+
+        <article class="card">
+          <div class="media"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1200&auto=format&fit=crop" alt="Pancake"></div>
+          <h3>Kabab</h3>
+          <div class="meta"><span>15 dəq</span><span>•</span><span>Səhər</span></div>
+        </article>
+
+        <article class="card">
+          <div class="media"><img src="https://images.unsplash.com/photo-1543353071-873f17a7a088?q=80&w=1200&auto=format&fit=crop" alt="Salat"></div>
+          <h3>Stalicni</h3>
+          <div class="meta"><span>20 dəq</span><span>•</span><span>Sağlam</span></div>
+        </article>
+
+        <article class="card">
+          <div class="media"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1200&auto=format&fit=crop" alt="Köftə"></div>
+          <h3>Qizartma Ət</h3>
+          <div class="meta"><span>30 dəq</span><span>•</span><span>Ət</span></div>
+        </article>
+
+
+
+      </div>
+    </main>
+  </div>
+  <script>
+    document.querySelectorAll('.fav').forEach(function(){});
+  </script>
+</body>
+</html>
